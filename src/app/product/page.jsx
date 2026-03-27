@@ -42,7 +42,6 @@ export default async function ProductPage({ searchParams }) {
           ))}
         </main>
       ) : (
-        /* Use the Client Component here to handle the click */
         <NoResults query={query} />
       )}
     </div>
