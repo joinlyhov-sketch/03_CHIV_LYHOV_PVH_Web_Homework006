@@ -1,6 +1,7 @@
 import React from "react";
 import { Calendar, Eye } from "lucide-react";
 import { Button } from "@/components/ui/button";
+import Link from "next/link";
 
 export default function CustomerTable({ customers }) {
   return (
@@ -43,13 +44,15 @@ export default function CustomerTable({ customers }) {
               </td>
               <td className="px-8 py-5">
                 <div className="flex justify-center">
-                  <Button
-                    variant="outline"
-                    className="h-9 px-4 rounded-xl border-slate-200 text-slate-600 font-bold text-xs flex gap-2 hover:bg-white hover:border-slate-300 transition-all shadow-sm"
-                  >
-                    <Eye className="size-3.5" />
-                    View Profile
-                  </Button>
+                  <Link href={`/customer/${customer.customerId}`}>
+                    <Button
+                      variant="outline"
+                      className="h-9 px-4 rounded-xl border-slate-200 text-slate-600 font-bold text-xs flex gap-2 hover:bg-white hover:border-slate-300 transition-all shadow-sm"
+                    >
+                      <Eye className="size-3.5" />
+                      View Profile
+                    </Button>
+                  </Link>
                 </div>
               </td>
             </tr>
